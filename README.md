@@ -13,6 +13,20 @@ https://garula.itch.io/the-freak-circus
 ══════════════════════════════
 
 La traduccion al español se descarga en la derecha en la opcion de "Comunicados"
+
+☕ Ko-fi
+
+https://ko-fi.com/prisioner0)](https://ko-fi.com/prisioner0)
+
+🟡 USDT (BEP20)
+
+Red: BNB Smart Chain (BEP20)
+
+0x584da47fe19435abcd31bb9314d49f4804093c5c
+
+⚠️ Importante: enviar únicamente USDT por la red BEP20 (BNB Smart Chain).
+
+
 Traducción al español
 
 PRISIONER0_
