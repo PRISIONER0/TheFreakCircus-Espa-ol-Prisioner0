@@ -14,6 +14,10 @@ https://garula.itch.io/the-freak-circus
 
 La traduccion al español se descarga en la derecha en la opcion de "Comunicados"
 
+link para android:
+
+https://pixeldrain.com/u/NtwAsdrq
+
 ☕ Ko-fi
 
 https://ko-fi.com/prisioner0
