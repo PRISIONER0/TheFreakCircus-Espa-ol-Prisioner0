@@ -16,7 +16,7 @@ La traduccion al español se descarga en la derecha en la opcion de "Comunicados
 
 ☕ Ko-fi
 
-https://ko-fi.com/prisioner0)](https://ko-fi.com/prisioner0)
+https://ko-fi.com/prisioner0
 
 🟡 USDT (BEP20)
 
